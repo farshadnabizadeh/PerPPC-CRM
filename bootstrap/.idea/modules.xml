@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../app/.idea/app.iml" filepath="$PROJECT_DIR$/../app/.idea/app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/bootstrap.iml" filepath="$PROJECT_DIR$/.idea/bootstrap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../config/.idea/config.iml" filepath="$PROJECT_DIR$/../config/.idea/config.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../database/.idea/database.iml" filepath="$PROJECT_DIR$/../database/.idea/database.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../lang/.idea/lang.iml" filepath="$PROJECT_DIR$/../lang/.idea/lang.iml" />
+    </modules>
+  </component>
+</project>

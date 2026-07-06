@@ -1,0 +1,60 @@
+.name-warning,
+.email-warning,
+.password-warning {
+    color: brown !important;
+    margin-left: 5px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.login-container,
+.register-container {
+    position: relative;
+    width: 100%;
+}
+
+.login-error-display,
+.register-error-display {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    border-radius: 5px;
+    padding: 5px 10px;
+    background-color: #A93226;
+    transform: translate(-8px, -5px);
+}
+
+
+.w-full {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff !important;
+}
+
+.display-error-email,
+.display-error-password,
+.display-error-name,
+.display-error-password {
+    display: none;
+}
+
+.list-unstyled {
+    list-style: none;
+}
+
+.datatable-wrapper.no-footer .datatable-container {
+    border-bottom: none;
+}
+
+.bg-shadow {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.ActiveBtn>.nav-link.collapsed,
+.ActiveBtn>.sidebar-nav {
+    background: #4154f1 !important;
+    color: #ffffff;
+}

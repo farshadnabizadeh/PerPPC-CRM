@@ -1,0 +1,35 @@
+.datePickerInput{
+    border: none;
+}
+.datePickerInput:focus{
+    outline: none;
+}
+.ui-datepicker-prev span,
+.ui-datepicker-next span {
+    /* Hide the default icons */
+   display: none !important;
+}
+.ui-datepicker .ui-datepicker-prev {
+    background-image: url('../../img/chevron-1.svg') !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+
+
+.ui-datepicker .ui-datepicker-next {
+    background-image: url('../../img/chevron-2.svg') !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+
+.datepickerContainer{
+    border-radius: 10px;
+    background-color:#fff;
+    border: 1px solid rgba(0,0,0,0.2);
+}
+.datePickerInput{
+    font-size: 12px;
+}
+.datePickerInput::placeholder{
+    font-size: 12px;
+}
