@@ -145,7 +145,7 @@
                             <span>Add Company</span>
                         </a>
                     </li>
-                    <li class="nav-item">
+                    <li class="nav-item" style="display:none;">
                         <a class="nav-link {{ 
                             request()->path() == 'company/view'
                             || request()->path() == 'lead/view/country'
@@ -184,7 +184,7 @@
                             <i class="bi bi-circle"></i><span>Lead Source</span>
                         </a>
                     </li>
-                    <li>
+                    <li style="display:none;">
                         <a href="{{ route('LeadInterest') }}">
                             <i class="bi bi-circle"></i><span>Lead Interest</span>
                         </a>
